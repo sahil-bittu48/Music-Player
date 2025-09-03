@@ -1,0 +1,172 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: "Inter",sans-serif;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100vw;
+    height: 100vh;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-color: #222222; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+}
+.container-dup{
+      animation: animate 5s linear 1s infinite;
+}
+@keyframes animate {
+   0%{
+    background-color:#222222;
+   } 
+   25%{
+    background-color:darkgoldenrod;
+   }
+   50%{
+    background-color: deeppink;
+   }
+   75%{
+    background-color: blueviolet;
+   }
+   100%{
+    background-color: #222222;
+   }
+}
+header{
+    width: 100vw;
+    height: 5vh;
+    position: fixed;
+    top: 0%;
+    background-color:white;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: column;
+    z-index: 2;
+    border-bottom: 1px solid rgb(215, 209, 209,);
+}
+h2{
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 10px;
+}
+.songlist{
+    width: 100vw;
+    height: 45vh;
+    position: fixed;
+    top: 5%;
+    background-color: rgb(0, 0, 0,0.7);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    transform: translateY(-100%);
+    transition: all 1s linear;
+}
+.songlist-dup{
+    transform: translateY(0%);
+}
+li{
+ margin-left: 25px;
+ margin-top: 25px;
+ color: white;
+ cursor: pointer;
+}
+li:hover{
+    color: blue;
+}
+.slicon{
+    position:absolute;
+    top: 100%;
+    left: 48.5%;
+    font-size: 35px;
+    cursor: pointer;
+    color: white;
+}
+h1{
+    color: white;
+}
+h3{
+    position: absolute;
+    top: 22%;
+    color: white;
+    font-weight: 300;
+    letter-spacing: 10px;
+    font-size: 15px;
+}
+.songimg{
+    width: 65%;
+    height: 35%;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0px 0px 5px black;
+}
+.songimg img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.seekbar{
+    width: 75%;
+    height: 2%;
+    border-radius: 25px;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+}
+.seekbar::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 8px solid rgb(255, 255, 255);
+    background-color: black;
+}
+.ppn{
+    width: 50%;
+    height: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.prev{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.play{
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    cursor: pointer;
+}
+.next{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.hover:hover{
+    background-color: #222222;
+    color: white;
+    border: 1px solid white;
+}
