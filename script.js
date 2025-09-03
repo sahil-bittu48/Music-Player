@@ -69,7 +69,7 @@ let songalist=document.querySelectorAll("li");
      animation.classList.add("container-dup")
      })
      next.addEventListener("click",()=>{
-      if(i==7){
+      if(i==8){
         return;
       }
        audioelement.src=audiosrc[++i].src;
@@ -113,5 +113,8 @@ let audiosrc=[
   },
   {
     src:"Songs/Pehla Pyaar - Kabir Singh-(Mr-Jat.in).mp3"
+  },
+  {
+   src:"Songs/Tujhe Kitna Chahne Lage Kabir Singh 128 Kbps.mp3"
   }
 ]
