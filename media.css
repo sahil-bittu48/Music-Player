@@ -1,21 +1,40 @@
 @media only screen and (min-width: 200px) and (max-width: 575px) {
     .slicon{
         left: 44%;
+         -webkit-tap-highlight-color: transparent;
     }
     .songlist{
         height: 88%;
     }
     li{
         margin-top: 12.5px;
-        -webkit-tap-highlight-color: none;
+        -webkit-tap-highlight-color: transparent;
         font-size: 13px;
         transition: all 3s linear;
     }
     h3{
     letter-spacing: 3px;
     font-size: 12px;
+    margin-top: 10px;
     }
     .ppn{
         width: 58%;
     }
+   .play{
+    -webkit-tap-highlight-color: transparent;
+   }
+   .prev{
+    -webkit-tap-highlight-color: transparent;
+   }
+   .next{
+    -webkit-tap-highlight-color: transparent;
+   }
+   .ppn{
+    -webkit-tap-highlight-color: transparent;
+   }
+   .hover:hover{
+    background-color:white;
+    color: black;
+
+}
 }

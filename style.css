@@ -11,7 +11,9 @@ html,body{
 .container{
     width: 100vw;
     height: 100vh;
-    background-color: #222222; 
+    background: url("Images/md6.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -19,23 +21,48 @@ html,body{
     gap: 50px;
 }
 .container-dup{
-      animation: animate 5s linear 1s infinite;
+      animation: animate 12s linear 1s infinite alternate;
 }
 @keyframes animate {
    0%{
-    background-color:#222222;
+    background: url("Images/md6.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
    } 
-   25%{
-    background-color:darkgoldenrod;
+   15%{
+    background: url("Images/md5.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
    }
-   50%{
-    background-color: deeppink;
+   28%{
+    background: url("Images/md4.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
    }
-   75%{
-    background-color: blueviolet;
+   42%{
+    background: url("Images/md3.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
+   }
+   58%{
+    background: url("Images/md2.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
+   }
+   70%{
+     background: url("Images/md1.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
+   }
+   85%{
+     background: url("Images/md7.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
    }
    100%{
-    background-color: #222222;
+      background: url("Images/md8.jpg");
+     background-repeat: no-repeat;
+    background-size: cover;
    }
 }
 header{
